@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+    <style>
+        /* Element selector */
+        /*div{
+            background-color: red;
+        }*|
+        /* class selector*/
+
+        .red{
+            color: blue;
+            background: #000;
+        }
+        /* id selector*/
+        #hello{
+            background-color: aqua;
+        }
+        /*child delector*/
+        article > p{
+            background-color: blue;
+        }
+        /*decendent selector*/
+        div p{
+            color: blueviolet;
+            background-color: antiquewhite;
+        }
+        /*universal selector*/
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /**pseudo selector*/
+        a:visited{
+            color: rgb(62, 62, 7);
+        }
+        a:link{
+            color: rgb(178, 67, 45);
+        }
+        a:active{
+            background-color: aqua;
+        }
+        a:hover{
+            background-color: wheat;
+        }
+        P:first-child{
+            background-color: tan;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="one">CLASS ONE DIV</div>
+    <div class = "red">I AM A div</div>
+    <div>i amanother fiv</div>
+    <div    id="hello">i am ID Selector</div>
+    <article> <!--child selector-->
+        <p> this is paragram</p>
+    </article>
+    
+    <div> <!--decendent selector-->
+        <h1>
+        <p> this is paragram</p>
+        </h1>
+    </div>
+    <a href="https://www.google.com">google</a>
+    <a href="https://www.youtube3.com">youtube</a>
+    
+    
+</body>
+</html>
