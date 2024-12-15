@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css box model</title>
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+
+        }
+    .box{
+        background-color: aqua;
+
+    }
+       
+      .box1{
+        color: yellow;
+        padding: 15px;
+        margin: 25px;
+        border: 2px;
+        height: 100px;
+        box-sizing: border-box;/* this take height padding and border will be under the iven height */
+    }
+    .box2{
+        color: tomato;
+        padding: 15px;
+        margin: 25px;
+        border: 2px solid black;
+        height: 100px;
+        box-sizing: border-box;
+    } /*if two boxes their margins will colloid then the margin of the greater margin will be considered*/
+    
+    
+        
+    </style>
+</head>
+<body>
+    <div class="box box1">I am a box</div> <!--if you want to give an element more then one class just put space-->
+    <div class="box box2">I am a box 2</div>
+</body>
+</html>
