@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>specificity of css
+    </title>
+    <style>
+        h1{
+            color: aqua;
+        }
+      /*position and order selector*/
+        .yellow{
+            color: yellow;
+        }
+        .cred{
+            color: wheat;
+        }
+        [data-x=a]{
+            color: black;
+        }
+        .cpurple{
+            color: blueviolet;
+        }/*when multiple class selector is given then the last class selector is gonna be considered*/ 
+
+        /*inline(1000)>ID selector(100)>class or attribute or pseudo class eg: [data-x=a] selector(10)>element or psedo ele selector(1)>universal selector(0)*/
+        /*important will over ride inline as well*/
+     
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="yellow cred cpurple" data-x="a">Cssssssssssssss</h1> <!--The applied color is purple-->
+    </div>
+    
+</body>
+</html>
