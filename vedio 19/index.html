@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS font, text and color properties</title>
+    <style>
+      
+    @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&display=swap')
+
+        h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-style: italic;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        p {
+            font-family: "Baloo Bhaijaan 2", sans-serif;
+            font-size: 32px;
+            line-height: 1;
+            letter-spacing: 2px;
+        }
+        h2{ 
+            text-align: center;
+            text-transform: lowercase;
+            text-decoration: underline;
+            text-decoration-color: rgb(224, 18, 18);
+        /* text-decoration-style: dotted;*/
+            text-decoration-thickness : 7px ;
+          /*  text-indent: 50px;*/
+            text-overflow: ellipsis;
+            
+        }
+        .Lorem{
+            border: 2px solid red;
+            width: 45px;
+            /*text-overflow: clip;*/
+            overflow: hidden;
+            word-break: break-all;
+
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+        <h1>FONTS</h1>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <P>This is the video on the fontsY </P>
+        <p class="Lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui corporis molestiae quia possimus inventore voluptate, doloremque nesciunt maxime id eaque recusandae sed voluptas minima eos, voluptatem dolore? Adipisci iure corporis quisquam, praesentium fugiat quasi hic aspernatur magni numquam, velit nobis doloribus quaerat similique veniam rerum!</p>
+    </div>
+</body>
+</html>
