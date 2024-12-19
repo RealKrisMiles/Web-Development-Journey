@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media query</title>
+    <style>
+        body{
+            background-color: red;
+        }
+       @media only screen and (max-width : 445px) {
+        body{
+            background-color: blueviolet;
+        }
+        .boxes{
+            flex-direction: column;
+        }
+       }
+       .boxes{
+        display: flex;
+       }
+       .box{
+        width: 344px;
+        height: 344px;
+        background-color: aqua;
+        padding: 3px;
+        margin: 3px;
+       }
+        /*@media not| only mediatype and(expressions){
+        CSS-code;
+        }*/
+    </style>
+</head>
+<body>
+    <div>HEY IM A RED BODY DIVE</div>
+    <div class="boxes">
+        <div class="box"></div> 
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    
+</body>
+</html>
