@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> css variables</title>
+    <style>
+        :root{
+            --color:blue;
+            --seccolor:rgb(222, 72, 72);
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        nav{
+            background-color: var(--color);
+        }
+        ul{
+            display: flex;
+        }
+        ul li{
+            list-style: none;
+            padding: 10px;
+            border:12px solid var(--seccolor);
+        }
+        ul li:first-child{
+            --color: green;
+            background-color: var(--color);
+          
+        }
+        .hello{
+            background-color: var(--seccolor);
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <nav>
+            <ul>
+                <li>home</li>
+                <li>contact</li>
+                <li>options</li>
+                <li>about</li>
+            </ul>
+        </nav>
+    </div>
+    <div class="hello"></div>
+</body>
+</html>
