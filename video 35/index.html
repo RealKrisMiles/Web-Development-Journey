@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More Css selector</title>
+    <style>
+        /* .box:first-child{
+            color: red;
+        } */
+        /* .box::first-line{
+            color: antiquewhite;
+        } */
+        /* .boxes *{
+            border: 2px solid black;
+        }
+       p,a,.box [data-color="primary"]{
+            margin-top: 20px;
+        } */
+        .boxes::before{
+            content: harry is good;
+        }
+        .boxes::after{
+            content: hello thereeeee;
+            color: thistle;
+        }
+        ::selection{
+            color: aqua;
+        }
+
+    </style>
+    
+</head>
+<body>
+    <div class="boxes">
+        <div class="box">heyyy Lorem ipsum dolor sit amet consectetur adip </div>
+        <div data-color="primary" class="box">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ut, in?</div>
+        <div class="box">hey Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deseru</div>
+
+    </div>
+    
+</body>
+</html>
