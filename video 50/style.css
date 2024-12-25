@@ -1,0 +1,15 @@
+.container{
+    filter: blur(10px);
+}
+.container1{
+    filter: brightness(100%), blur(10px),contrast(200%);
+}
+.container2{
+    filter: blur(10px);
+}
+.container3{
+    /* filter: grayscale(50%); */
+    /* filter: sepia(50%); */
+    /* filter: invert(1); */
+    filter: opacity(50%);
+}
