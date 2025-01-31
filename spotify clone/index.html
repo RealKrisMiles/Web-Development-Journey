@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <div class="container bg-black flex">
+        <div class="left  ">
+            <div class="close">
+                <img class="invert closed" src="image/close.svg" alt="">
+            </div>
+            <div class="home bg-grey rounded p-1 m-1">
+                <div class="logo">
+                    <img class="invert" src="image/logo.svg" alt="logo">
+                </div>
+                <ul>
+                    <li><img class="invert" src="image/home.svg" alt="home">Home</li>
+                    <li><img class="invert" src="image/search.svg" alt="home">Search</li>
+                    
+                </ul>
+            </div>
+            <div class="library rounded bg-grey p-1 m-1">
+                <div class="some">
+                    <div class="heading flex">
+                        <span class="hehe flex"> <img class="plus invert" src="image/repo.svg" alt="">
+                            Your library</span>
+                        <span class="flex"> <img class="plus invert" src="image/plus.svg" alt=""></span>
+                    </div>
+                </div>
+                <div class="songList">
+                    <ul>
+                        
+                    </ul>
+                </div>
+
+
+                <div class="footer flex">
+                    <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+                </div>
+            </div>
+
+        </div>
+        <div class="right bg-grey rounded p-1 ">
+            <div class="header">
+                <div class="nav">
+                    <div class="hamburgerContainer">
+                    
+                        <img class="invert hamburger" width="40px" src="image/hamburger.svg" alt="">
+                   
+                    <img class="arrow" src="image/arrow-left-01-stroke-rounded.svg" alt="">
+
+                    <img class="arrow" src="image/arrow-right-01-stroke-rounded.svg" alt="">
+                </div></div>
+                <div class="buttons">
+                    <button class="signupbtn">Sign Up</button>
+                    <button class="loginbtn">Login</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylist">
+                <h1>Spotify Playlist</h1>
+                <div  class="cardContainer">
+                    <div data-folder="keshi" class="card">
+                        <div  class="play">
+                            <img src="image/play-circle-02-stroke-rounded.svg" alt="">
+                        </div>
+                        <img src="https://i.pinimg.com/originals/86/07/74/86077466b0ea1cb5d04661708c9a8ea5.jpg" alt="">
+                        <h2>Happy Hits!</h2>
+                        <p>Hits tp boost your mood and fill you with happiness</p>
+
+                    </div></div>
+                    <div data-folder="HYBS" class="card">
+                        <div  class="play">
+                            <img src="image/play-circle-02-stroke-rounded.svg" alt="">
+                        </div>
+                        <img src="https://i.pinimg.com/originals/da/e0/a7/dae0a78b63164db603b5b7531c32de13.jpg" alt="">
+                        <h2>This is Keshi</h2>
+                        <p>Listen to all new keshi's album and see what comes up...</p>
+
+                    </div>
+               
+
+                </div>
+                <div class="playbar invert flex ">
+                    <div class="seekbar">
+                        <div class="circle"></div>
+                    </div>
+                    <div class="abovebar">   
+                    <div class="songinfo invert"></div>
+                    <div class="songbutton">
+                        <img id="previous" src="image/prevsong.svg" alt="" srcset="">
+                        <img id="play" src="image/play.svg" alt="" srcset="">
+                        <img id="next" src="image/nextsong.svg" alt="" srcset="">
+                    </div>
+                    <div class="timevol flex">
+                    <div class="songtime invert"></div>
+                    <div class="volume flex">
+                        <img width="25px" src="image/volume.svg" alt="">
+                        <div class="range">
+                            <input type="range" name="volume" id="">
+                        </div>
+                    </div></div>
+                </div>
+             </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+<script src="notworking.js"></script>
+
+</html>

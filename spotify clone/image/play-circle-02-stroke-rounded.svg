@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100" height="100">
+    <!-- Circular background -->
+    <circle cx="12" cy="12" r="12" fill="#48d427" />
+    <!-- Play button -->
+    <path d="M16.33 12L9.67 8V16l6.66-4z" fill="black" />
+</svg>

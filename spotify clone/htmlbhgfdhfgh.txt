@@ -1,0 +1,40 @@
+      <div class="card">
+                        <div class="play">
+                            <img src="image/play-circle-02-stroke-rounded.svg" alt="">
+                        </div>
+                        <img src="https://i.pinimg.com/originals/86/07/74/86077466b0ea1cb5d04661708c9a8ea5.jpg" alt="">
+                        <h2>Happy Hits!</h2>
+                        <p>Hits tp boost your mood and fill you with happiness</p>
+
+                    </div>
+                    <div class="card">
+                        <img src="https://i.pinimg.com/originals/da/e0/a7/dae0a78b63164db603b5b7531c32de13.jpg" alt="">
+                        <h2>This is Keshi</h2>
+                        <p>Listen to all new keshi's album and see what comes up...</p>
+
+                    </div>
+                    <div class="card">
+                        <img src="https://i.pinimg.com/originals/a0/db/bf/a0dbbf3f421165457c35af0d5e6a7807.jpg" alt="">
+                        <h2>Gabriel</h2>
+                        <p>Listen to the new album called as Gabriel</p>
+
+                    </div>
+                    <div class="card">
+                        <img src="https://i.pinimg.com/originals/08/7c/a9/087ca9f79c837dd21b678b0be1251269.jpg" alt="">
+                        <h2>Ripper</h2>
+                        <p>Listen to the new album called as The Ripper</p>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="image/play-circle-02-stroke-rounded.svg" alt="">
+                        </div>
+                        <img src="https://i.pinimg.com/originals/81/cd/eb/81cdeb2fedf11ab9c7c856a400bde880.jpg" alt="">
+                        <h2>You and I</h2>
+                        <p>For Someone whom i doubt will end up with me</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://i.pinimg.com/originals/15/74/bb/1574bb739843ed5dfa20095bb8eb8ac4.jpg" alt="">
+                        <h2>Kill Your Self</h2>
+                        <p>Feeling suicidal? why not listen to this music and die</p>
+                    </div>
