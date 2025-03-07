@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React</title>
+    <style>
+         .box{
+            color:aqua;
+            border:2px solid black;
+            height: 121px;
+            width: 121px;
+            padding:23px;
+         }
+    </style>
+</head>
+<body>
+    <div class="box box1"> i AM BOX 1</div>
+    <div class="box box2">i AM BOX 2</div>
+    <div class="box box3">i AM BOX 3</div>
+    
+</body>
+<script>
+    setTimeout(()=>{
+        document.querySelector(".box1").innerText="hey"
+    },1000);
+    setTimeout(() => {
+        document.querySelector(".box2").innerHTML="kris lost this love"
+    }, 2000);
+    setTimeout(() => {
+        document.querySelector(".box3").innerHTML="all his exs he didnt even kiss are having a fun time with their current love"
+    }, 3000);
+    
+</script>
+</html>
