@@ -1,0 +1,8 @@
+.footerbar{
+ 
+    text-align: center;
+   background-color: rgb(181, 137, 83);
+   width: 100%;
+   bottom: 0;
+   position: fixed;
+}
